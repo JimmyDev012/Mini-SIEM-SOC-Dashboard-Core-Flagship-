@@ -1,0 +1,6 @@
+198.51.100.42 - webguest [10/Jan/2026:02:33:14] "GET /admin HTTP/1.1" 403 199
+198.51.100.42 - webguest [10/Jan/2026:02:33:44] "GET /admin HTTP/1.1" 403 199
+198.51.100.42 - webguest [10/Jan/2026:02:34:14] "GET /admin HTTP/1.1" 403 199
+198.51.100.42 - webguest [10/Jan/2026:02:34:44] "GET /admin HTTP/1.1" 403 199
+198.51.100.42 - webguest [10/Jan/2026:02:35:14] "GET /admin HTTP/1.1" 403 199
+203.0.113.101 - - [10/Jan/2026:11:11:01] "GET /index.html HTTP/1.1" 200 1450

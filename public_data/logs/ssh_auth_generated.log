@@ -1,0 +1,5 @@
+2026-01-10T00:45:00 | linux-jump | 45.95.147.12 | root | failed
+2026-01-10T00:45:15 | linux-jump | 45.95.147.12 | admin | failed
+2026-01-10T00:45:30 | linux-jump | 45.95.147.12 | dbadmin | failed
+2026-01-10T00:45:45 | linux-jump | 45.95.147.12 | analyst | failed
+2026-01-10T00:46:00 | linux-jump | 45.95.147.12 | svc-backup | failed

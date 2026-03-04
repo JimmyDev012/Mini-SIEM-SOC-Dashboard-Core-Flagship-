@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini SIEM SOC Dashboard</title>
+  <link rel="stylesheet" href="/frontend/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>ELITE MINI SIEM / SOC DASHBOARD</h1>
+    <button id="loadSamples">Ingest Sample Logs</button>
+  </header>
+
+  <main>
+    <section class="cards" id="kpis"></section>
+
+    <section class="panel">
+      <h2>Alerts Queue</h2>
+      <table id="alertsTable">
+        <thead><tr><th>ID</th><th>Type</th><th>Severity</th><th>Risk</th><th>MITRE</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section class="split">
+      <div class="panel">
+        <h2>Top Offending IPs</h2>
+        <ul id="topIps"></ul>
+      </div>
+      <div class="panel">
+        <h2>Most Targeted Accounts</h2>
+        <ul id="topUsers"></ul>
+      </div>
+      <div class="panel">
+        <h2>Suspicious Timeline</h2>
+        <ul id="timeline"></ul>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Incident Cases</h2>
+      <table id="casesTable">
+        <thead><tr><th>Case ID</th><th>Title</th><th>Assigned</th><th>Status</th><th>Report</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="/frontend/app.js"></script>
+</body>
+</html>

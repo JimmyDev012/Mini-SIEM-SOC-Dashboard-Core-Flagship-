@@ -1,0 +1,7 @@
+{"timestamp": "2026-01-10T00:15:00", "event_id": 4625, "ip": "198.51.100.80", "username": "administrator", "hostname": "DC01"}
+{"timestamp": "2026-01-10T00:16:00", "event_id": 4625, "ip": "198.51.100.80", "username": "administrator", "hostname": "DC01"}
+{"timestamp": "2026-01-10T00:17:00", "event_id": 4625, "ip": "198.51.100.80", "username": "administrator", "hostname": "DC01"}
+{"timestamp": "2026-01-10T00:18:00", "event_id": 4625, "ip": "198.51.100.80", "username": "administrator", "hostname": "DC01"}
+{"timestamp": "2026-01-10T00:19:00", "event_id": 4625, "ip": "198.51.100.80", "username": "administrator", "hostname": "DC01"}
+{"timestamp": "2026-01-10T00:20:00", "event_id": 4625, "ip": "198.51.100.80", "username": "administrator", "hostname": "DC01"}
+{"timestamp": "2026-01-10T02:15:00", "event_id": 4688, "ip": "10.0.0.30", "username": "intern1", "hostname": "WS-INT-1", "privilege_action": "Attempted to modify local admin group"}

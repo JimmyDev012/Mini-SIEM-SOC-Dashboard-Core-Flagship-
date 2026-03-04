@@ -1,0 +1,7 @@
+{"timestamp":"2026-01-10T00:22:01","event_id":4624,"ip":"203.0.113.66","username":"jdoe","hostname":"WIN-CLIENT-22"}
+{"timestamp":"2026-01-10T09:10:02","event_id":4625,"ip":"198.51.100.25","username":"administrator","hostname":"DC01"}
+{"timestamp":"2026-01-10T09:10:20","event_id":4625,"ip":"198.51.100.25","username":"administrator","hostname":"DC01"}
+{"timestamp":"2026-01-10T09:10:40","event_id":4625,"ip":"198.51.100.25","username":"administrator","hostname":"DC01"}
+{"timestamp":"2026-01-10T09:11:00","event_id":4625,"ip":"198.51.100.25","username":"administrator","hostname":"DC01"}
+{"timestamp":"2026-01-10T09:11:30","event_id":4625,"ip":"198.51.100.25","username":"administrator","hostname":"DC01"}
+{"timestamp":"2026-01-10T13:22:00","event_id":4688,"ip":"10.0.0.12","username":"analyst1","hostname":"WIN-WS-7","privilege_action":"Added user to Domain Admins"}
